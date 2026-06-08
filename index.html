@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تور تعاملی</title>
+<style>
+body{margin:0;background:#111;color:#fff;font-family:Tahoma}
+.viewer{max-width:1500px;margin:auto;position:relative}
+.viewer img{width:100%;display:block}
+.hot{position:absolute;width:34px;height:34px;border-radius:50%;
+background:#ffbf00;border:2px solid #fff;color:#000;font-weight:bold;
+display:flex;align-items:center;justify-content:center;cursor:pointer}
+#overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95)}
+#overlay img{max-width:95%;max-height:88%;position:absolute;left:50%;top:50%;
+transform:translate(-50%,-50%)}
+.close{position:absolute;right:20px;top:10px;font-size:42px;cursor:pointer;color:#fff}
+</style>
+</head>
+<body>
+<div class="viewer">
+<img src="سایت اصلی.png">
+
+<!-- مطابق شماره‌های روی تصویر اصلی -->
+<div class="hot" style="left:80%;top:18%" onclick="openV('1.JPG')">1</div>
+<div class="hot" style="left:75%;top:25%" onclick="openV('2.JPG')">2</div>
+<div class="hot" style="left:68%;top:49%" onclick="openV('3.JPG')">3</div>
+<div class="hot" style="left:49%;top:53%" onclick="openV('4.JPG')">4</div>
+<div class="hot" style="left:49%;top:66%" onclick="openV('5.JPG')">5</div>
+<div class="hot" style="left:18%;top:36%" onclick="openV('6.JPG')">6</div>
+</div>
+
+<div id="overlay">
+<div class="close" onclick="overlay.style.display='none'">&times;</div>
+<img id="imgv">
+</div>
+
+<script>
+function openV(src){
+document.getElementById('imgv').src=src;
+document.getElementById('overlay').style.display='block';
+}
+</script>
+</body>
+</html>
